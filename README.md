@@ -1,38 +1,32 @@
-# About Me
-As a College graduate, I'm excited to launch my career in software development. With a diploma in Software Development from Bow Valley College, I've gained a solid foundation in building robust and scalable applications.
+# Hi, I'm Pat
 
-# Technologies I Love
-- Next.js
-- TypeScript
-- Tailwind CSS
-- React
+I'm a software developer in Calgary. I build Next.js apps that you can use in a browser or from an AI assistant: the website is the source of truth, and an MCP server on the same app lets Claude, ChatGPT, Gemini or Muse do the same work by chat.
 
-# What I Bring to the Table
-With a strong command of React and web application development, I'm confident in my ability to deliver high-quality solutions. I'm passionate about collaborating with others and contributing to innovative projects.
+Software Development diploma, Bow Valley College. Open to junior developer and QA roles.
 
-# Technical Skills:
- - Windows Forms and C#
- - Android Studio with Java
- - Next.js, React and TypeScript (passion project)
- - Vercel hosting
- - SQL languages (with a preference for PostgreSQL)
+## Live apps
 
-## Collaboration Opportunities:
-If you're interested in collaborating on a project or sharing knowledge, I'd love to connect!
+| App | What it does | Use it from AI |
+| --- | --- | --- |
+| [Invoice Pro](https://invoicepro.patmac.ca) | Invoices, customers and products for small teams, with organizations and plans | [MCP connector](https://invoicepro.patmac.ca/mcp) |
+| [Budget](https://budget.patmac.ca) | Monthly budget: fixed bills, take-home pay, spending and receipt scanning | [MCP connector](https://budget.patmac.ca/mcp) |
+| [Clock Out](https://clockout.patmac.ca) | Time clock and weekly timecards for teams, with geofenced clock-in and PDF/Excel exports | [MCP connector](https://clockout.patmac.ca/mcp) |
+| [Pat's PreTrips](https://www.patspretrips.ca) | Pre-trip inspections and defect tracking for truck drivers | [MCP connector](https://github.com/Pmacdon15/pats-pretrips/blob/main/docs/mcp-ai-guide.md) |
+| [Blogs](https://blogs.patmac.ca) | Blog with a block editor; draft and publish posts from an AI chat | [MCP connector](https://blogs.patmac.ca/mcp) |
+| [AB DOT Watch](https://www.abdotwatch.com) | Crowd-sourced live map of DOT checks and weigh scale status in Alberta | |
 
-<img alt="TypeScript" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/TypeScript/typescript2.svg"/> <img alt="Python" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python2.svg"/> <img alt="C#" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/CSharp/csharp1.svg"/> <img alt="Java" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Java/java1.svg"/>  
+Also live: [Gas Load Calculator](https://gwc.patmac.ca) (truck load calculator for gas cylinders, with an Android widget), [Santa Tracker](https://santa.patmac.ca), and [Patmac MCP](https://github.com/Pmacdon15/patmac-mcp), a self-hosted MCP server for my own GitHub, Vercel and Search Console work.
 
-<img alt="React" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/React/react2.svg"/> <img alt="Next JS" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/NextJS/nextjs2.svg"/> <img alt="tailwind" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/TailwindCSS/tailwindcss2.svg"> 
+## Stack
 
-<img alt="Visual Studio Code" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/VisualStudioCode/visualstudiocode2.svg"/>
+Next.js 16 (App Router, Cache Components), TypeScript, React 19, Tailwind CSS, Clerk, Neon Postgres, TanStack Query, Zod on client and server, Vercel, Sentry, Biome and Vitest.
 
-<img alt="MySQL" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/MySQL/mysql2.svg"/> <img alt="Postgres" src ="https://ziadoua.github.io/m3-Markdown-Badges/badges/PostgreSQL/postgresql1.svg"/> <img alt="SQLite" src ="https://ziadoua.github.io/m3-Markdown-Badges/badges/SQLite/sqlite2.svg"/>
+## How I work
 
-<img alt="Vercel" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Vercel/vercel2.svg"/> <img alt="Apache" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Apache/apache1.svg"/>
+- **Tests:** Invoice Pro, Clock Out, Blogs and Pat's PreTrips enforce 100% test coverage in CI, and a build test fails if any page loses its prerendered static shell.
+- **CI on every pull request:** the main apps run Biome, type checking, tests and a dependency audit, plus a Vercel preview deployment. Commits are signed.
+- **Errors to fixes:** a GitHub Actions workflow polls Sentry, opens an issue for each new production error and hands it to Claude Code, which opens a fix PR for me to review. Closing the issue resolves the error in Sentry.
 
-![GitHub Stats](https://gh-stats.patmac.ca/api/stats/pmacdon15/chart)
+## Contact
 
-
-
-
-
+[patmac.ca](https://patmac.ca) · [Get in touch](https://patmac.ca/contact)
